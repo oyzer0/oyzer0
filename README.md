@@ -6,7 +6,7 @@ I founded [OYZER0, LLC](https://oyzer0.com/team#founder) and lead development of
 
 ## Try a check
 
-An invoice total of `"125.50"` looks right to a person. A program expecting a number sees a string. [Open the example](https://oyzer0.com/demo?example=quoted-total), remove the quotes and run the check again. It runs in your browser without an API key.
+An invoice total of `"125.5"` looks right to a person. A program expecting a number sees a string. [Open the example](https://oyzer0.com/demo?example=quoted-total), remove the quotes and run the check again. It runs in your browser without an API key.
 
 For a look at streaming, [compare two recorded runs](https://oyzer0.com/examples/invoice#results) and see why one of them has no delivery rate.
 
