@@ -1,18 +1,18 @@
 # Junyuan Huang
 
-I founded [OYZER0, LLC](https://oyzer0.com/team#founder) and lead development of [Inspector Cloud](https://oyzer0.com/). I build tools that check structured AI responses and measure how long streaming APIs take to deliver them.
+I founded and run [OYZER0, LLC](https://oyzer0.com/team#founder). I lead development of [Inspector Cloud](https://oyzer0.com/), a browser tool for developers who use AI to extract invoices or route support tickets.
 
-## When valid JSON breaks an import
+## Inspector Cloud
 
 An invoice parser expects a number. Put the total in quotes and the same digits arrive as a string.
 
 [![Inspector Cloud checks an invoice. A quoted total passes six of seven rules. Removing the quotes makes all seven pass.](assets/invoice-check.png)](https://oyzer0.com/#invoice-flow)
 
-[Try the type check](https://oyzer0.com/#invoice-flow) or [inspect all seven rules](https://oyzer0.com/demo?example=quoted-total). Both run in the browser without an API key.
+[Try the invoice check](https://oyzer0.com/demo?example=quoted-total) or [test a support ticket](https://oyzer0.com/demo?example=percent-confidence). Both run locally without an API key. The [example inputs and exported reports](https://github.com/oyzer0/oyzer0/tree/main/inspector-cloud) show which rule fails and what changes after the fix.
 
-[Compare two recorded streams](https://oyzer0.com/examples/invoice#results) to see why the runner withholds a delivery rate for an 86 ms burst.
+I also measured how long two responses took to reach the client. [The results](https://oyzer0.com/examples/invoice#results) show why the runner withheld a delivery rate for an 86 ms burst.
 
-## Selected projects
+## Personal open-source projects
 
 - **[Model Test](https://github.com/oyzer0/model-test)** · A Python CLI for checking model responses and comparing streaming latency across compatible APIs.
 - **[AgentMark](https://github.com/oyzer0/agentmark)** · Turn documents into Markdown in your browser. [Open the converter](https://oyzer0.github.io/agentmark/)

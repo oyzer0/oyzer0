@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "evaluatedAt": "2026-12-18T17:29:07.080Z",
+  "preset": "invoice",
+  "declaredSource": "unspecified",
+  "sourceVerified": false,
+  "passed": false,
+  "checks": [
+    {
+      "rule": "JSON syntax",
+      "passed": true,
+      "detail": "The response parses as JSON."
+    },
+    {
+      "rule": "Object shape",
+      "passed": true,
+      "detail": "The top-level value is an object."
+    },
+    {
+      "rule": "Required fields",
+      "passed": true,
+      "detail": "All required fields are present."
+    },
+    {
+      "rule": "Additional fields",
+      "passed": true,
+      "detail": "No additional fields."
+    },
+    {
+      "rule": "invoice_id",
+      "passed": true,
+      "detail": "Must be a nonempty string."
+    },
+    {
+      "rule": "currency",
+      "passed": true,
+      "detail": "Must equal the string USD."
+    },
+    {
+      "rule": "total",
+      "passed": false,
+      "detail": "Must be a finite number greater than or equal to zero."
+    }
+  ],
+  "scope": "Local response-shape validation only. No model request, factuality evaluation, TTFT measurement, or cloud export."
+}
