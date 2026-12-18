@@ -1,0 +1,43 @@
+<svg viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg" width="1200" height="630" role="img" aria-labelledby="title desc">
+  <title id="title">Why an invoice total can fail validation</title>
+  <desc id="desc">The quoted total is a string, so six of seven checks pass. Remove the quotes to supply a number and all seven pass.</desc>
+  <defs>
+    <path id="link" d="M0 0h80m-11-11L80 0 69 11" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+    <style>
+      text{font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;fill:#142d27}
+      .code{font-family:Menlo,Consolas,"Liberation Mono",monospace;font-size:36px}
+      .light{fill:#ffffff}.subtle{fill:#486458;font-size:31px}.outcome{font-size:37px;font-weight:600}
+    </style>
+  </defs>
+  <rect width="1200" height="630" fill="#f6f9f6"/>
+  <g transform="translate(55 45)" fill="#00684f">
+    <path fill-rule="evenodd" d="M24 0 46 12v24L24 48 2 36V12Zm0 10L11 17v14l13 7 13-7V17Z"/>
+    <path d="M8 37 40 11" stroke="#00684f" stroke-width="6"/>
+  </g>
+  <text x="119" y="84" font-size="43" font-weight="600" letter-spacing="-1.4">Inspector Cloud</text>
+  <text x="1145" y="81" class="subtle" text-anchor="end">Invoice validation</text>
+  <path d="M55 129H1145" stroke="#c6d8d0" stroke-width="2"/>
+  <g text-anchor="middle">
+    <text x="257" y="198" class="subtle">Model output</text>
+    <text x="663" y="198" class="subtle">JSON type</text>
+    <text x="1000" y="198" class="subtle">Checks passed</text>
+    <rect x="55" y="229" width="405" height="106" rx="13" fill="#113830"/>
+    <text x="257" y="294" class="code light">"total": <tspan fill="#ffcab7">"125.5"</tspan></text>
+    <use href="#link" x="484" y="282" stroke="#8b9f97"/>
+    <text x="663" y="294" class="code">string</text>
+    <use href="#link" x="764" y="282" stroke="#9b3825"/>
+    <rect x="871" y="229" width="274" height="106" rx="13" fill="#ffede6" stroke="#b9543c" stroke-width="2"/>
+    <path d="m907 269 26 26m-26 0 26-26" stroke="#9b3825" stroke-width="5" stroke-linecap="round"/>
+    <text x="1036" y="294" class="outcome" style="fill:#953825">6 of 7</text>
+    <path d="M257 347v94m-11-11 11 11 11-11" stroke="#426e60" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="288" y="405" class="subtle" text-anchor="start">Remove the quotes</text>
+    <rect x="55" y="455" width="405" height="106" rx="13" fill="#113830"/>
+    <text x="257" y="520" class="code light">"total": <tspan fill="#abf0d3">125.5</tspan></text>
+    <use href="#link" x="484" y="508" stroke="#8b9f97"/>
+    <text x="663" y="520" class="code">number</text>
+    <use href="#link" x="764" y="508" stroke="#00684f"/>
+    <rect x="871" y="455" width="274" height="106" rx="13" fill="#dff5ea" stroke="#008062" stroke-width="2"/>
+    <path d="m904 509 11 11 23-26" stroke="#00684f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1036" y="520" class="outcome" style="fill:#00684f">7 of 7</text>
+  </g>
+</svg>

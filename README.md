@@ -1,14 +1,16 @@
 # Junyuan Huang
 
-I founded [OYZER0, LLC](https://oyzer0.com/team#founder) and lead development of [Inspector Cloud](https://oyzer0.com/). I work on two questions about AI APIs. Can an application use the answer it receives? How long does it take to arrive?
+I founded [OYZER0, LLC](https://oyzer0.com/team#founder) and lead development of [Inspector Cloud](https://oyzer0.com/). I build tools that check structured AI responses and measure how long streaming APIs take to deliver them.
 
-[![A paper tape passing through a green inspection lens](assets/inspection.jpg)](https://oyzer0.com/)
+## When valid JSON breaks an import
 
-## Try a check
+An invoice parser expects a number. Put the total in quotes and the same digits arrive as a string.
 
-An invoice total of `"125.5"` looks right to a person. A program expecting a number sees a string. [Open the example](https://oyzer0.com/demo?example=quoted-total), remove the quotes and run the check again. It runs in your browser without an API key.
+[![Inspector Cloud checks an invoice. A quoted total passes six of seven rules. Removing the quotes makes all seven pass.](assets/invoice-check.png)](https://oyzer0.com/#invoice-flow)
 
-For a look at streaming, [compare two recorded runs](https://oyzer0.com/examples/invoice#results) and see why one of them has no delivery rate.
+[Try the type check](https://oyzer0.com/#invoice-flow) or [inspect all seven rules](https://oyzer0.com/demo?example=quoted-total). Both run in the browser without an API key.
+
+[Compare two recorded streams](https://oyzer0.com/examples/invoice#results) to see why the runner withholds a delivery rate for an 86 ms burst.
 
 ## Selected projects
 
